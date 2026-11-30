@@ -1,13 +1,13 @@
 # 📅 Cronograma Semanal de afazeres no NPI(14h às 18h)
 
-> Atualizado em: **27/11/2026**  
-> Semana: **23/11 → 27/11/2026**
+> Atualizado em: **30/11/2026**  
+> Semana: **30/11 → 04/12/2026**
 
 ---
 
 ## 🎯 Objetivos da Semana
 
-- Participar do Grupo de IA (Sexta) 
+-
 
 ---
 
@@ -15,11 +15,11 @@
 
 | Dia          | 14h – 15h                               | 15h – 16h                               | 16h – 17h                                   |  17h – 18h                       | Status |
 |--------------|-----------------------------------------|-----------------------------------------|---------------------------------------------|-----------------------------------|------|
-| **Segunda**  | Estudar pra prova do prof. Matheus      | Estudar pra prova do prof. Matheus      | Estudar pra prova do prof. Matheus          | Estudar pra prova do prof. Matheus | ✅ |
-| **Terça**    | Estudar pra prova do prof. Marcelo      | Estudar pra prova do prof. Marcelo      | Estudar pra prova do prof. Marcelo          | Estudar pra prova do prof. Marcelo | ✅ |
-| **Quarta**   | Estudar pra prova da prof. Renata       | Estudar pra prova da prof. Renata       | Estudar pra prova da prof. Renata           | Estudar pra prova da prof. Renata  | ✅ |
-| **Quinta**   | Lista do Guilherme                      | Lista do Guilherme                      | Lista do Guilherme                          | Lista do Guilherme                 | ✅ |
-| **Sexta**    | Estudar pra prova do prof. Guilherme    | Estudar pra prova do prof. Guilherme    | Estudar pra prova do prof. Guilherme        | Estudar pra prova do prof. Guilh.  | ✅ |
+| **Segunda**  | Curso de oratória                       | Curso de oratória(Fim 15h30)            | Estudar pra prova do prof. Guilherme        | Estudar pra prova do prof. Guilh.  | ⬜ |
+| **Terça**    | Estudando pro exame de recursividade    | Estudando pro exame de recursividade    | Estudando pro exame de recursividade        | Estudando pro exame de recursivid. | ⬜ |
+| **Quarta**   | Estudando pro exame de recursividade    | Estudando pro exame de recursividade    | Estudando pro exame de recursividade        | Estudando pro exame de recursivid. | ⬜ |
+| **Quinta**   | Estudando pro exame de recursividade    | Estudando pro exame de recursividade    | Estudando pro exame de recursividade        | Estudando pro exame de recursivid. | ⬜ |
+| **Sexta**    | Estudando pro exame de recursividade    | Estudando pro exame de recursividade    | Estudando pro exame de recursividade        | Estudando pro exame de recursivid. | ⬜ |
 
 > **Legenda:** ⬜ Planejado &nbsp;&nbsp; ✅ Concluído &nbsp;&nbsp; ❌ Cancelado
 
@@ -27,40 +27,40 @@
 
 ## 📝 Detalhamento Diário (14h – 18h)
 
-### Segunda-feira — 23/11
-- **14h – 15h45** → Sergio nos chamou para ver a reunião sobre 
-- **15h45 - 16h** → Estudando pra prova do prof. Matheus
-- **16h – 16h20** → Estudando pra prova do prof. Matheus
-- **16h20 – 18h** → Estudando pra prova do prof. Matheus
-- **Notas:** 
+### Segunda-feira — 30/11
+- **14h – 15h** → Curso de oratória
+- **15h – 15h30** → Curso de oratória
+- **15h30 – 17h** → Fazendo o cronograma semanal e estudando pra prova do Guilherme
+- **17h – 18h** → Estudando pra prova do Guilherme
+- **Notas:**
 
-### Terça-feira — 24/11
-- **8h – 9h**   → Palestra e pits para convidados do ELI SUMMIT
-- **9h – 10h**  → Palestra e pits para convidados do ELI SUMMIT
-- **10h – 11h** → Estudei para a prova do Marcelo
-- **11h – 12h** → Estudei para a prova do Marcelo
-- **Notas:** 
+### Terça-feira — 01/12
+- **14h – 15h** → 
+- **15h – 16h** → 
+- **16h – 17h** → 
+- **17h – 18h** → 
+- **Notas:**
 
-### Quarta-feira — 25/11
-- **8h – 9h**   → Palestra e pits para convidados do ELI SUMMIT
-- **9h – 10h**  → Palestra e pits para convidados do ELI SUMMIT
-- **10h – 11h** → Estudei para a prova da Renata
-- **11h – 12h** → Estudei para a prova da Renata
+### Quarta-feira — 02/12
+- **14h – 15h** → 
+- **15h – 16h** → 
+- **16h – 17h** → 
+- **17h – 18h** → 
 - **Notas:**
   
-### Quinta-feira — 26/11
-- **8h – 9h**   → Palestra e pits para convidados do ELI SUMMIT
-- **9h – 10h**  → Palestra e pits para convidados do ELI SUMMIT
-- **10h – 11h** → Fazendo lista do Guilherme
-- **11h – 12h** → Fazendo lista do Guilherme
+### Quinta-feira — 03/12
+- **14h – 15h** → 
+- **15h – 16h** → 
+- **16h – 17h** → 
+- **17h – 18h** → 
 - **Notas:**
 
-### Sexta-feira — 27/11
-- **14h – 15h** → Estudando pra prova do prof. Guilherme
-- **15h – 16h** → Estudando pra prova do prof. Guilherme
-- **16h – 17h** → Estudando pra prova do prof. Guilherme
-- **17h – 18h** → Estudando pra prova do prof. Guilherme
-- **Notas: Hoje não teve grupo de IA porque já entraram em recesso **
+### Sexta-feira — 04/12
+- **14h – 15h** → 
+- **15h – 16h** → 
+- **16h – 17h** → 
+- **17h – 18h** → 
+- **Notas:**
 
 ---
 
@@ -72,9 +72,9 @@
 
 ## 📌 Observações
 
-- Essa semana, terça, quarta e quinta, o npi foi no período da manhã em razão da realização do ELI SUMIIT em Londrina
+- 
 -
 
 ---
 
-*Última atualização: 27/11/2026*
+*Última atualização: 30/11/2026*
