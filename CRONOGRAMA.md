@@ -1,6 +1,6 @@
 # 📅 Cronograma Semanal de afazeres no NPI(14h às 18h)
 
-> Atualizado em: **30/11/2026**  
+> Atualizado em: **01/12/2026**  
 > Semana: **30/11 → 04/12/2026**
 
 ---
@@ -15,8 +15,8 @@
 
 | Dia          | 14h – 15h                               | 15h – 16h                               | 16h – 17h                                   |  17h – 18h                       | Status |
 |--------------|-----------------------------------------|-----------------------------------------|---------------------------------------------|-----------------------------------|------|
-| **Segunda**  | Curso de oratória                       | Curso de oratória(Fim 15h30)            | Estudar pra prova do prof. Guilherme        | Estudar pra prova do prof. Guilh.  | ⬜ |
-| **Terça**    | Estudando pro exame de recursividade    | Estudando pro exame de recursividade    | Estudando pro exame de recursividade        | Estudando pro exame de recursivid. | ⬜ |
+| **Segunda**  | Curso de oratória                       | Curso de oratória(Fim 15h30)            | Estudar pra prova do prof. Guilherme        | Estudar pra prova do prof. Guilh.  | ✅ |
+| **Terça**    | Estudando pro exame de recursividade    | Estudando pro exame de recursividade    | Estudando pro exame de recursividade        | Estudando pro exame de recursivid. | ✅ |
 | **Quarta**   | Estudando pro exame de recursividade    | Estudando pro exame de recursividade    | Estudando pro exame de recursividade        | Estudando pro exame de recursivid. | ⬜ |
 | **Quinta**   | Estudando pro exame de recursividade    | Estudando pro exame de recursividade    | Estudando pro exame de recursividade        | Estudando pro exame de recursivid. | ⬜ |
 | **Sexta**    | Estudando pro exame de recursividade    | Estudando pro exame de recursividade    | Estudando pro exame de recursividade        | Estudando pro exame de recursivid. | ⬜ |
@@ -35,11 +35,11 @@
 - **Notas:**
 
 ### Terça-feira — 01/12
-- **14h – 15h** → 
-- **15h – 16h** → 
-- **16h – 17h** → 
-- **17h – 18h** → 
-- **Notas:**
+- **14h – 15h** → Estudando pro exame de recursividade
+- **15h – 16h** → Estudando pro exame de recursividade
+- **16h – 17h** → Estudando pro exame de recursividade
+- **17h – 18h** → Estudando pro exame de recursividade
+- **Notas: Faltam 24 dias hohoho**
 
 ### Quarta-feira — 02/12
 - **14h – 15h** → 
