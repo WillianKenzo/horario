@@ -77,4 +77,4 @@
 
 ---
 
-*Última atualização: 30/11/2026*
+*Última atualização: 01/12/2026*
