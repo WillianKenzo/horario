@@ -1,6 +1,6 @@
 # 📅 Cronograma Semanal de afazeres no NPI(14h às 18h)
 
-> Atualizado em: **01/12/2026**  
+> Atualizado em: **02/12/2026**  
 > Semana: **30/11 → 04/12/2026**
 
 ---
@@ -42,16 +42,16 @@
 - **Notas: Faltam 24 dias hohoho**
 
 ### Quarta-feira — 02/12
-- **14h – 15h** → 
-- **15h – 16h** → 
-- **16h – 17h** → 
-- **17h – 18h** → 
+- **14h – 15h** → Curso de oratória
+- **15h – 15h30** → Curso de oratória
+- **15h30 – 17h** → Ajudando o Koga montando roda do robô 
+- **17h – 18h** → Ajudando o Koga montando roda do robô 
 - **Notas:**
   
 ### Quinta-feira — 03/12
 - **14h – 15h** → 
-- **15h – 16h** → 
-- **16h – 17h** → 
+- **15h – 15h30** → 
+- **15h30 – 17h** → 
 - **17h – 18h** → 
 - **Notas:**
 
@@ -77,4 +77,4 @@
 
 ---
 
-*Última atualização: 01/12/2026*
+*Última atualização: 02/12/2026*
